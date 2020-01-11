@@ -1,5 +1,6 @@
 To Convert the created level into a playable one, the path,entities and crates needs to be loaded to gameplay ones. IDTable singleton was created to fulfill this need.
 
+## Crate
 | ID |   Crate Name   | Scene Path                                      |
 |----|:--------------:|-------------------------------------------------|
 | -1 | Null           | Null                                            |
@@ -13,5 +14,18 @@ To Convert the created level into a playable one, the path,entities and crates n
 | 7  | Life           | res://gameplay/crates/obj_crate_life.tscn       |
 | 8  | TNT            | res://gameplay/crates/obj_crate_tnt.tscn        |
 | 9  | Nitro          | res://gameplay/crates/obj_crate_nitro.tscn      | 
-| 10 | TNT Japanese   | res://gameplay/crates/obj_crate_tnt.tscn        | <- JPTexture:bool is true
-| 11 | Nitro Japanese | res://gameplay/crates/obj_crate_nitro.tscn      | <- JPTexture:bool is true
+
+## Time Trial Crate
+
+| ID | Crate Name | Scene Path |
+|----|:----------:|------------|
+| 0  | Time Zero  |       TODO |
+| 1  | Time One   |       TODO |
+| 2  | Time Two   |       TODO |
+| 3  | Time Three |       TODO |
+
+## Timeable Crates
+The following data tells the editor which ->Crates<- can turn into time trial crates
+
+| 0 | 1 | 2 | 3 | 4 | 5 | 7 |
+|---|:-:|---|---|---|---|---| 
