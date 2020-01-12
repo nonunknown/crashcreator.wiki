@@ -13,7 +13,8 @@ To Convert the created level into a playable one, the path,entities and crates n
 | 6  | Aku Aku        | res://gameplay/crates/obj_crate_aku.tscn        |
 | 7  | Life           | res://gameplay/crates/obj_crate_life.tscn       |
 | 8  | TNT            | res://gameplay/crates/obj_crate_tnt.tscn        |
-| 9  | Nitro          | res://gameplay/crates/obj_crate_nitro.tscn      | 
+| 9  | Nitro          | res://gameplay/crates/obj_crate_nitro.tscn      |
+| 10 | TIME           | res://gameplay/crates/obj_crate_time.tscn       |
 
 ## Time Trial Crate
 
