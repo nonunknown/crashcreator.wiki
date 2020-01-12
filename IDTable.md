@@ -18,12 +18,12 @@ To Convert the created level into a playable one, the path,entities and crates n
 
 ## Time Trial Crate
 
-| ID | Crate Name | Scene Path |
-|----|:----------:|------------|
-| 0  | Time Zero  |       TODO |
-| 1  | Time One   |       TODO |
-| 2  | Time Two   |       TODO |
-| 3  | Time Three |       TODO |
+| ID | Crate Name |
+|----|:----------:|
+| 0  | Time Zero  |
+| 1  | Time One   |
+| 2  | Time Two   |
+| 3  | Time Three |
 
 ## Timeable Crates
 The following data tells the editor which ->Crates<- can turn into time trial crates
